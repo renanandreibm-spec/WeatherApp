@@ -1,0 +1,17 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView android:layout_width="120dp" android:layout_height="120dp" android:src="@mipmap/ic_launcher" />
+        <TextView android:text="Nome: Renan Andrei Beck Meira" />
+        <TextView android:text="RA: (coloque aqui)" />
+        <TextView android:text="Curso: Sistemas de Informação" />
+        <TextView android:text="Polo: (coloque aqui)" />
+    </LinearLayout>
+</ScrollView>
